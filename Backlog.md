@@ -8,3 +8,4 @@
 - package to pypi
 - implement pydantic for document parsing
 - implement difflib to parse llm output that is multiple choice
+- implement code that will produce a python script to run the analysis run in BRAD
