@@ -17,7 +17,10 @@
     def userOutput(output, chatstatus=None):
         """This function standardizes how information is printed to the user and allows for logging"""
         print(output)
-        chatstatus['process']['output'] += output
+        if chatstatus['process']['output'] is None:
+            chatstatus['process']['output'] = output
+        else:
+            chatstatus['process']['output'] += output
         return chatstatus
 ```
 
