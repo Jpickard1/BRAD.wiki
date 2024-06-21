@@ -3,7 +3,24 @@
 - writer.py: finish this to make a report body
 
 **Backlog**
-- logging: make the output/debug logging consistent
+- logging: make display and saving of output to the user and debugging information consistent across all files. Two functions below are in the `BRAD/log.py` file, and to standardize how information is displayed to the user, we need to replace `print()` statements with these functions. To do this, we need to:
+    1. For all files in the library `BRAD/`, lets add the statement `from BRAD import log` at the top near the other `BRAD` import statements.
+    2. For each `print()` statement in the file, we should replace the `print(<output>)` statements used for displaying debugging information with `log.debugLog(<output>, chatstatus=chatstatus)` statements. 
+    3. For each `print()` statement in the file, we should replace the `print(<output>)` statements used for displaying output information to the user with `chatstatus = log.userOutput(<output>, chatstatus=chatstatus)` statements. 
+
+```
+    # BRAD/log.py lines 76-90
+    def debugLog(output, chatstatus=None):
+        """This function standardizes how debugging information is provided to the user"""
+        logging.info(output) if chatstatus['config']['debug'] else None
+
+    def userOutput(output, chatstatus=None):
+        """This function standardizes how information is printed to the user and allows for logging"""
+        print(output)
+        chatstatus['process']['output'] += output
+        return chatstatus
+```
+
 - work on data visualization
 - package to pypi
 - implement pydantic for document parsing
