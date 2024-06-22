@@ -1,9 +1,16 @@
 **In Progress**
-- debug code for reranking documents with pagerank
-- writer.py: finish this to make a report body
+- debug code for reranking documents with pagerank (Marc)
+- writer.py: finish this to make a report body (Joshua)
+- read all documentation and add module level documentation (Joshua)
 
 **Backlog**
-- logging: make display and saving of output to the user and debugging information consistent across all files. Two functions below are in the `BRAD/log.py` file, and to standardize how information is displayed to the user, we need to replace `print()` statements with these functions. To do this, we need to:
+- improve llm output parsing:
+  - pydantic: ensures typing of llm output
+  - json parser: can format llm output
+  - grobid: recommended by Alex
+  - implement difflib to parse llm output that is multiple choice
+
+- logging: (Vivan) make display and saving of output to the user and debugging information consistent across all files. Two functions below are in the `BRAD/log.py` file, and to standardize how information is displayed to the user, we need to replace `print()` statements with these functions. To do this, we need to:
     1. For all files in the library `BRAD/`, lets add the statement `from BRAD import log` at the top near the other `BRAD` import statements.
     2. For each `print()` statement in the file, we should replace the `print(<output>)` statements used for displaying debugging information with `log.debugLog(<output>, chatstatus=chatstatus)` statements. 
     3. For each `print()` statement in the file, we should replace the `print(<output>)` statements used for displaying output information to the user with `chatstatus = log.userOutput(<output>, chatstatus=chatstatus)` statements. 
@@ -24,9 +31,6 @@
         return chatstatus
 ```
 
-- proof all documentation of codes and add module level documentation
 - package to pypi
-- implement pydantic for document parsing
-- implement difflib to parse llm output that is multiple choice
 - implement code that will produce a python script to run the analysis run in BRAD
 - work on data visualization
