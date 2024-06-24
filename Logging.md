@@ -2,6 +2,7 @@ We can use the following schema for the logs of the large output file. Per Coope
 ```
 [
     1: {
+        'TIME'   : <time stamp>,
         'PROMPT' : <input from the user or preplanned prompt>,
         'OUTPUT' : <output displayed to the user>,
         'STATUS' : {
@@ -41,6 +42,7 @@ We can use the following schema for the logs of the large output file. Per Coope
             ]
     },
 2 : {
+        'TIME'   : <time stamp>,
         'PROMPT' : <second prompt>,
         ...
     },
