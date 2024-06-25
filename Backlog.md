@@ -5,10 +5,9 @@
 - working on rerouting for more complex planned processes (Joshua)
 
 **Backlog**
-- improve llm output parsing:
+- improve llm output parsing (Nat):
   - pydantic: ensures typing of llm output
   - json parser: can format llm output
-  - grobid: recommended by Alex
   - implement difflib to parse llm output that is multiple choice
 - lets make some different latex templates for outputing information from BRAD and lets make a nice system for using the different temapltes.
 - package to pypi and conda
