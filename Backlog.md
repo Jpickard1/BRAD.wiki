@@ -5,7 +5,7 @@
 - working on rerouting for more complex planned processes (Joshua)
 
 **Backlog**
-- improve llm output parsing (Nat):
+- improve [llm output parsing](https://python.langchain.com/v0.1/docs/modules/model_io/output_parsers/) (Nat):
   - pydantic: ensures typing of llm output
   - json parser: can format llm output
   - implement difflib to parse llm output that is multiple choice
