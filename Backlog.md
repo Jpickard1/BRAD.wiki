@@ -1,7 +1,8 @@
 **In Progress**
-- debug code for reranking documents with pagerank (Marc)
-- writer.py: finish this to make a report body (Joshua)
-- read all documentation and add module level documentation (Joshua)
+- working on grobid, building the database and retrieval (Marc)
+- working on output/debug logging (Vivan)
+- working on conda install (Joshua)
+- working on rerouting for more complex planned processes (Joshua)
 
 **Backlog**
 - improve llm output parsing:
@@ -30,7 +31,7 @@
             chatstatus['process']['output'] += output
         return chatstatus
 ```
-
-- package to pypi
+- lets make some different latex templates for outputing information from BRAD and lets make a nice system for using the different temapltes.
+- package to pypi and conda
 - implement code that will produce a python script to run the analysis run in BRAD
 - work on data visualization
