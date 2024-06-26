@@ -4,7 +4,7 @@
 - working on conda install (Joshua)
 - working on rerouting for more complex planned processes (Joshua)
 
-**Backlog**
+**Backlog of items for BRAD Code Base**
 - improve [llm output parsing](https://python.langchain.com/v0.1/docs/modules/model_io/output_parsers/) (Nat?):
   - pydantic: ensures typing of llm output
   - json parser: can format llm output
@@ -15,6 +15,10 @@
 - work on data visualization
 - how can we turn BRAD off mid chat and then turn BRAD back on for the same chat?
 - put planner call into the planner module
-- figure out how to get output returned when running a python code with BRAD
-- figure out how to make more complicated/better reports
-- figure out how to let BRAD reset its own configuration parameters?
+- get output returned when running a matlab/python code with BRAD
+- make more complicated/better reports
+- add images to BRAD retrieval
+
+**Backlog of code to write that will work with BRAD**
+- [Hardwired Genome python codes](https://github.com/Jpickard1/HardwiredGenome-Python) (Joshua + Yuchen)
+- can we write some code to make it do basic machine learning problems?
