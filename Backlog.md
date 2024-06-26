@@ -1,15 +1,23 @@
-**In Progress**
+**Done for no**
 - working on grobid, building the database and retrieval (Marc)
 - working on output/debug logging (Vivan)
-- working on conda install (Joshua)
 - working on rerouting for more complex planned processes (Joshua)
+- lets make some different latex templates for outputing information from BRAD and lets make a nice system for using the different temapltes (Vivan).
+
+**In Progress**
+- working on conda install (Joshua)
+- fix the bug in the complicated router nonsense (Joshua)
+- clean up the scraping code (Marc)
+- comment RAG codes (Marc)
+- logging all llm calls (Nat)
+
+
 
 **Backlog of items for BRAD Code Base**
 - improve [llm output parsing](https://python.langchain.com/v0.1/docs/modules/model_io/output_parsers/) (Nat?):
   - pydantic: ensures typing of llm output
   - json parser: can format llm output
   - implement difflib to parse llm output that is multiple choice
-- lets make some different latex templates for outputing information from BRAD and lets make a nice system for using the different temapltes (Vivan).
 - package to pypi and conda (Joshua)
 - implement code that will produce a python script to run the analysis run in BRAD
 - work on data visualization
