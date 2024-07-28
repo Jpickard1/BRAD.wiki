@@ -2,8 +2,8 @@ The Planner module uses the following schema. This is a requirement of pipelines
 
 ```
 {
-    "name": "Biomarker Selection Loop",
-    "description": "This pipeline performs iterative biomarker selection on time series bulk RNAseq data.",
+    "name": "<name of the pipeline>",
+    "description": "<description of the pipeline>.",
     "queue": {
         0: {
             "order": 0,
@@ -26,6 +26,9 @@ The Planner module uses the following schema. This is a requirement of pipelines
             "description": "This step builds models of the time series data that can be used for sensor selection.",
             "next": [3]
         },
+        3: {
+            ...
+        }
         ...
     }
 }
